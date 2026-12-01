@@ -1,0 +1,1 @@
+import{a as e,n as t}from"./index-Dc1-NYck.js";import{n}from"./T-CKVWtHYM.js";var r=e();function i(){return(0,r.jsx)(t,{title:(0,r.jsx)(n,{en:`That page isn’t here.`}),children:(0,r.jsx)(`p`,{children:(0,r.jsx)(n,{en:`Go back to the start to choose a faith.`})})})}export{i as default};
